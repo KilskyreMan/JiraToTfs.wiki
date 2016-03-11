@@ -16,8 +16,21 @@ It is published under the [GNU Public License](http://www.gnu.org/licenses/gpl-3
  + Ticket states maintained (closed tickets in Jira comes across as closed in TFS).
  + History of who and when ticket was created added as comments to TFS entry.
  + Hyperlink to original Jira ticket created on TFS entry.
+
+## Getting Started
+### Finding latest build
+Todo..
+### Dependencies
+Todo..
+### Credential and access to Jira
+Todo..
+### Credentials and access to TFS 
+Todo..
+
+# Building Sources
+To do
  
-## Acknowledgements
+# Acknowledgements
 This utility would not be possible with out the help / consumption of
 * [RestSharp](http://restsharp.org/)
 * [TechTalk.JiraRestClient](https://github.com/techtalk/JiraRestClient)
