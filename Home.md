@@ -27,12 +27,15 @@ Todo..
 ### Credentials and access to TFS 
 Todo..
 
-# Building Sources
-To do
+## Building Sources
+Todo
  
-# Acknowledgements
+## Acknowledgements
 This utility would not be possible with out the help / consumption of
 * [RestSharp](http://restsharp.org/)
 * [TechTalk.JiraRestClient](https://github.com/techtalk/JiraRestClient)
 * [The Noun Project](https://thenounproject.com/)
 * [Log4Net](https://logging.apache.org/log4net/)
+
+## Contact Details / Raising issues
+Todo..
