@@ -36,6 +36,7 @@ This utility would not be possible with out the help / consumption of
 * [TechTalk.JiraRestClient](https://github.com/techtalk/JiraRestClient)
 * [The Noun Project](https://thenounproject.com/)
 * [Log4Net](https://logging.apache.org/log4net/)
+* [FreeExtractor](http://freeextractor.sourceforge.net/FreeExtractor/)
 
 ## Contact Details / Raising issues
 Todo..
