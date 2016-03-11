@@ -10,4 +10,5 @@ JiraToTFS is a windows based utility for migrating tickets from [Altassian Jira]
 + Will maintain as much Jira information as possible:
  + Stories, Bugs etc mapped accordingly to their TFS equivalent.
  + Jira linkages between tickets / sub tickets maintained
+
    Stories and linked tasks maintained as for example PBIs and linked tasks in TFS.
