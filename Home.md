@@ -21,22 +21,24 @@ It is published under the [GNU Public License](http://www.gnu.org/licenses/gpl-3
 ## Current Release
 * v1.0.0 can be found on GitHub [here](https://github.com/KilskyreMan/JiraToTfs/releases).
 
-### Team Foundation Server Object Model
+#### Run-time Requirement
 JiraToTFS requires Team Foundation Server Object Model.
 + This is installed by default by Visual Studio 2012.
 + If Visual Studio not installed, installer for TFS Server Object Model can be found [here](https://visualstudiogallery.msdn.microsoft.com/f30e5cc7-036e-449c-a541-d522299445aa).
 
-### Credential and access to Jira
+## Importing Tickets
+## Credential and access to Jira
 Todo..
 ### Credentials and access to TFS 
 Todo..
  
 ## Common errors
+
 ## Technical Details
 * JiraToTfs is written in C# using Visual Studio 2012
  * Will also build and run under Visual Studio 2015.
-* Requires .NET 4.
-* Talks to Jira via a customised version of [techTalk.JiraRestClient](https://github.com/techtalk/JiraRestClient) to talk to Jira (via [Rest API v2](https://developer.atlassian.com/jiradev/jira-apis/jira-rest-apis/jira-rest-api-tutorials/jira-rest-api-version-2-tutorial)).
+ * Source can be found [here](https://github.com/KilskyreMan/JiraToTfs).
+* Talks to Jira via a customised version of [techTalk.JiraRestClient](https://github.com/techtalk/JiraRestClient).
 * Talks to TFS via Microsoft.TeamFoundation.Client v2.0.50727 (shipped with Visual Studio 2012).
 
 ## Acknowledgements
