@@ -25,7 +25,7 @@ Latest release can be found on GitHub here.
 ### Dependencies
 JiraToTFS requires Team Foundation Server Object Models.
 + This is installed by default if running JiraToTfs from a PC with Visual Studio 2012.
-+ Installer for TFS Object Models can be found [here](https://visualstudiogallery.msdn.microsoft.com/f30e5cc7-036e-449c-a541-d522299445aa).
++ Installer for TFS Server Object Model can be found [here](https://visualstudiogallery.msdn.microsoft.com/f30e5cc7-036e-449c-a541-d522299445aa).
 
 ### Credential and access to Jira
 Todo..
