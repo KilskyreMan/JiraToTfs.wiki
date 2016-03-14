@@ -24,9 +24,8 @@ It is published under the [GNU Public License](http://www.gnu.org/licenses/gpl-3
 ##### Run-time Requirements
 JiraToTFS requires 
 + Team Foundation Server Object Model
- + Installed by Visual Studio 2012, if not installer can be found here.
- + If Visual Studio not installed, installer for TFS Server Object Model can be found [here](https://visualstudiogallery.msdn.microsoft.com/f30e5cc7-036e-449c-a541-d522299445aa).
- + [.NET 4.](https://www.microsoft.com/en-gb/download/details.aspx?id=17718).
+ + Installed by Visual Studio 2012 otherwise can be found [here](https://visualstudiogallery.msdn.microsoft.com/f30e5cc7-036e-449c-a541-d522299445aa).
++ [.NET 4.](https://www.microsoft.com/en-gb/download/details.aspx?id=17718).
 
 ## Importing Tickets
 ## Credential and access to Jira
