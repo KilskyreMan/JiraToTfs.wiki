@@ -18,22 +18,18 @@ It is published under the [GNU Public License](http://www.gnu.org/licenses/gpl-3
  + Hyperlink to original Jira ticket created on TFS entry.
 + Can be run more than once. Tickets previously imported will not be imported again.
 
-## Getting Started
-### Latest Release
-Latest release can be found on GitHub here.
-
-### Dependencies
+## Current Release
+* v1.0.0 can be found on GitHub [here](https://github.com/KilskyreMan/JiraToTfs/releases).
+### Run-time Dependencies
 JiraToTFS requires Team Foundation Server Object Models.
 + This is installed by default if running JiraToTfs from a PC with Visual Studio 2012.
-+ Installer for TFS Server Object Model can be found [here](https://visualstudiogallery.msdn.microsoft.com/f30e5cc7-036e-449c-a541-d522299445aa).
++ Or alternatively, installer for TFS Server Object Model can be found [here](https://visualstudiogallery.msdn.microsoft.com/f30e5cc7-036e-449c-a541-d522299445aa).
 
 ### Credential and access to Jira
 Todo..
 ### Credentials and access to TFS 
 Todo..
 
-## Building Sources
-Todo
  
 ## Common errors
 
@@ -44,6 +40,13 @@ This utility would not be possible with out the help / consumption of
 * [The Noun Project](https://thenounproject.com/)
 * [Log4Net](https://logging.apache.org/log4net/)
 * [FreeExtractor](http://freeextractor.sourceforge.net/FreeExtractor/)
+
+## Technical Details
+* JiraToTfs is written in C# using Visual Studio 2012
+ * Will also build and run under Visual Studio 2015.
+* Requires .NET 4.
+* Talks to Jira via a customised version of [techTalk.JiraRestClient](https://github.com/techtalk/JiraRestClient) to talk to Jira (via [Rest API v2](https://developer.atlassian.com/jiradev/jira-apis/jira-rest-apis/jira-rest-api-tutorials/jira-rest-api-version-2-tutorial)).
+* Talks to TFS via Microsoft.TeamFoundation.Client v2.0.50727 (shipped with Visual Studio 2012).
 
 ## Contact Details / Raising issues
 Todo..
