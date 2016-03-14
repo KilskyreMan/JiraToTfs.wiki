@@ -19,19 +19,18 @@ It is published under the [GNU Public License](http://www.gnu.org/licenses/gpl-3
 + Can be run more than once. Tickets previously imported will not be imported again.
 
 ## Current Release
+**Latest Build**
 * v1.0.0 can be found on GitHub [here](https://github.com/KilskyreMan/JiraToTfs/releases).
 
-##### Run-time Requirements
+**Run-time Requirements**
+
 JiraToTFS requires 
 + Team Foundation Server Object Model
  + Installed by Visual Studio 2012 otherwise can be found [here](https://visualstudiogallery.msdn.microsoft.com/f30e5cc7-036e-449c-a541-d522299445aa).
 + [.NET 4.](https://www.microsoft.com/en-gb/download/details.aspx?id=17718).
 
-## Importing Tickets
-## Credential and access to Jira
-Todo..
-### Credentials and access to TFS 
-Todo..
+## To Import
+
  
 ## Common errors
 
