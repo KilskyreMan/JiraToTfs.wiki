@@ -16,12 +16,17 @@ It is published under the [GNU Public License](http://www.gnu.org/licenses/gpl-3
  + Ticket states maintained (closed tickets in Jira comes across as closed in TFS).
  + History of who and when ticket was created added as comments to TFS entry.
  + Hyperlink to original Jira ticket created on TFS entry.
++ Can be run more than once. Tickets previously imported will not be imported again.
 
 ## Getting Started
-### Finding latest build
-Todo..
+### Latest Release
+Latest release can be found on GitHub here.
+
 ### Dependencies
-Todo..
+JiraToTFS requires Team Foundation Server Object Models.
++ This is installed by default if running JiraToTfs from a PC with Visual Studio 2012.
++ Installer for TFS Object Models can be found [here](https://visualstudiogallery.msdn.microsoft.com/f30e5cc7-036e-449c-a541-d522299445aa).
+
 ### Credential and access to Jira
 Todo..
 ### Credentials and access to TFS 
@@ -30,6 +35,8 @@ Todo..
 ## Building Sources
 Todo
  
+## Common errors
+
 ## Acknowledgements
 This utility would not be possible with out the help / consumption of
 * [RestSharp](http://restsharp.org/)
