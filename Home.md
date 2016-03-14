@@ -31,6 +31,16 @@ JiraToTFS requires
 
 ## To Import
 
+###Step 1 - Supply your Jira Credentials and Project Key
+![Alt attribute text Here](../images/JiraToTfs-Step1.png)
+
+**Jira Server**: This is your '[base url](https://confluence.atlassian.com/doc/configuring-the-server-base-url-148592.html)' for Jira. For example: Jira's Demo project's base url would be https://jira.atlassian.com.
+
+***User name***: User name / email for logging into Jira.
+
+***Password***: Password for logging into Jira. Blank if not required.
+
+***Project Key***: Your Jira '[Project Key](https://confluence.atlassian.com/jira/editing-a-project-key-389284652.html)'. For example: Jira Demo's project is 'Demo'.
  
 ## Common errors
 
