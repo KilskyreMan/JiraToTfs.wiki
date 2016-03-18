@@ -34,9 +34,7 @@ JiraToTFS requires
 ###Step 1 - Supply your Jira Credentials and Project Key
 [[images/JiraToTfs-Step1.png]]
 
-**Jira Server**: This is your '[base url](https://confluence.atlassian.com/doc/configuring-the-server-base-url-148592.html)' for Jira.
- 
-For example: Jira's Demo project's base url would be https://jira.atlassian.com.
+**Jira Server**: This is your Jira '[base url](https://confluence.atlassian.com/doc/configuring-the-server-base-url-148592.html)'. Jira's Demo project's base url is https://jira.atlassian.com.
 
 ***User name***: User name / email for logging into Jira.
 
