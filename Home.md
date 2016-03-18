@@ -49,12 +49,12 @@ Navigate your way to the desired TFS project by using the ***Select*** button. Y
 
 ***Note*** you may be asked to login twice. This is a known issue and will be addressed in a later release.
 
-####TFS Teams###
+####TFS Teams
 If you've configured TFS to use [Teams](https://msdn.microsoft.com/en-us/library/dn144940.aspx), by selecting one here, all tickets will be assigned to that team.
 
 If you don't use Teams, just ignore this option.
 
-####Impersonation###
+####Impersonation
 
 JiraToTfs will attempt to use [Impersonation](https://blogs.msdn.microsoft.com/taylaf/2009/12/04/introducing-tfs-impersonation/) to recreate tickets in TFS under the name of the original Jira ticket author.
 
@@ -66,7 +66,18 @@ If Impersonation is *not* turned on, JiraToTFS will warn you.
 
 ***Note*** It's possible to import tickets with Impersonation turned *off*. If this is the case all tickets will be created under the credentials of the person running this utility.
 
+###Advanced Settings
+For the most part, supplying your Jira and TFS credentials / TFS Project is enough to get importing.
+
+If you want to change the mappings between Jira and TFS ticket 'types' or provide default values for customised fields you will need to access "Advanced Settings".
+
+####Jira to TFS
+
+
 ## Common errors
+
+###JIRA returned status: Unauthorized
+Check your Jira credentials (user name and / or password) and try again.
 
 ## Technical Details
 * JiraToTfs is written in C# using Visual Studio 2012
