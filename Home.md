@@ -105,7 +105,10 @@ To restore defaults click ***Restore Defaults***.
 ###JIRA returned status: Unauthorized
 Unable to connect to Jira. Check your Jira credentials (user name and / or password) and try again.
 
-TF400324: Team Foundation Services not available from server
+###Jira returned status: Forbidden
+Either you don't have rights to import via the REST api for this jira project or REST API has not been enabled for this project. Contact your Jira Administrator for help.
+
+###TF400324: Team Foundation Services not available from server
 Communication has been lost with TFS server. Check internet / network settings and reselect via the "select" button.
 
 ## Technical Details
