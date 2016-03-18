@@ -71,13 +71,28 @@ For the most part, supplying your Jira and TFS credentials / TFS Project is enou
 
 If you want to change the mappings between Jira and TFS ticket 'types' or provide default values for customised fields you will need to access "Advanced Settings".
 
-####Jira to TFS
+####Work Item Type Tab
+Here you can re-arrange ticket type mappings between Jira and TFS. For example: a task in Jira can be mapped to a Product Backlog Item in TFS.
 
+To restore defaults, click "Restore defaults".
+
+####Default Field Values Tab
+If you have custom fields that require a default value for all tickets imported, set it here.
+
+####Default User
+This is only useful if you have [Impersonation](https://blogs.msdn.microsoft.com/taylaf/2009/12/04/introducing-tfs-impersonation/) enabled.
+
+JiraToTfs will attempt to map original jira ticket author with a matching TFS user. If this fails, you can designate an alternative default ticket creator / assignee.
+
+Other than this, all tickets not matched with a TFS user will be created /assigned to the person who is running this utility.
 
 ## Common errors
 
 ###JIRA returned status: Unauthorized
-Check your Jira credentials (user name and / or password) and try again.
+Unable to connect to Jira. Check your Jira credentials (user name and / or password) and try again.
+
+TF400324: Team Foundation Services not available from server
+Communication has been lost with TFS server. Check internet / network settings and reselect via the "select" button.
 
 ## Technical Details
 * JiraToTfs is written in C# using Visual Studio 2012
