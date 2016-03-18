@@ -38,9 +38,9 @@ JiraToTFS requires
 
 ***User name***: User name / email for logging into Jira.
 
-***Password***: Password for logging into Jira. Blank if not required.
+***Password***: Your Password for logging into Jira. Blank if not required.
 
-***Project Key***: Your Jira '[Project Key](https://confluence.atlassian.com/jira/editing-a-project-key-389284652.html)'. For example: Jira Demo's project is 'Demo'.
+***Project Key***: Your Jira '[Project Key](https://confluence.atlassian.com/jira/editing-a-project-key-389284652.html)'. Jira Demo's project key is 'Demo'.
  
 ## Common errors
 
