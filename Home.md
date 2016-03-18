@@ -41,7 +41,32 @@ JiraToTFS requires
 ***Password***: Your Password for logging into Jira. Blank if not required.
 
 ***Project Key***: Your Jira '[Project Key](https://confluence.atlassian.com/jira/editing-a-project-key-389284652.html)'. Jira Demo's project key is 'Demo'.
- 
+
+###Step 2 - Locate your TFS Project
+[[images/JiraToTfs-Step2.png]]
+
+Navigate your way to the desired TFS project by using the ***Select*** button. You will need your login credentials for TFS. 
+
+***Note*** you may be asked to login twice. This is a known issue and will be addressed in a later release.
+
+####TFS Teams###
+If you've configured TFS to use [Teams](https://msdn.microsoft.com/en-us/library/dn144940.aspx), by selecting one here, all tickets will be assigned to that team.
+
+If you don't use Teams, just ignore this option.
+
+####Impersonation###
+
+JiraToTfs will attempt to use [Impersonation](https://blogs.msdn.microsoft.com/taylaf/2009/12/04/introducing-tfs-impersonation/) to recreate tickets in TFS under the name of the original Jira ticket author.
+
+To do this:
+* You will need matching jira users set up under TFS.
+** JiraToTfs will attempt to match first by email address, then by name.
+* You will need Impersonation enabled on your TFS server.
+
+If Impersonation is *not* turned on, JiraToTFS will warn you.
+
+***Note*** It's possible to import tickets with Impersonation turned off. If this is the case all tickets will be created under the credentials of the person running this utility.
+
 ## Common errors
 
 ## Technical Details
