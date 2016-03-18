@@ -86,6 +86,20 @@ JiraToTfs will attempt to map original jira ticket author with a matching TFS us
 
 Other than this, all tickets not matched with a TFS user will be created /assigned to the person who is running this utility.
 
+####New Work Item
+Jira tickets marked as 'To-do' can be set to their next 'state' when imported into TFS.
+
+This can be useful where the assumption is that everything logged in Jira has been approved by a Product Owner and are regarded as no longer 'new' in TFS.
+
+See [Microsoft Work-Flow](https://msdn.microsoft.com/en-us/library/vstudio/jj920147.aspx).
+
+####Bug Priorities
+Some organisations define their own unique prioritisation listing for bugs.
+
+Instead of using Microsoft's standard Priority Field, you can choose a custom field to hold prioritisation.
+
+To restore defaults click ***Restore Defaults***.
+
 ## Common errors
 
 ###JIRA returned status: Unauthorized
