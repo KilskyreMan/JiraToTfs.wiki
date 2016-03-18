@@ -59,13 +59,12 @@ If you don't use Teams, just ignore this option.
 JiraToTfs will attempt to use [Impersonation](https://blogs.msdn.microsoft.com/taylaf/2009/12/04/introducing-tfs-impersonation/) to recreate tickets in TFS under the name of the original Jira ticket author.
 
 To do this:
-* You will need matching jira users set up under TFS.
-** JiraToTfs will attempt to match first by email address, then by name.
+* You will need matching jira users set up under TFS. JiraToTfs will attempt to match first by email address, then by name.
 * You will need Impersonation enabled on your TFS server.
 
 If Impersonation is *not* turned on, JiraToTFS will warn you.
 
-***Note*** It's possible to import tickets with Impersonation turned off. If this is the case all tickets will be created under the credentials of the person running this utility.
+***Note*** It's possible to import tickets with Impersonation turned *off*. If this is the case all tickets will be created under the credentials of the person running this utility.
 
 ## Common errors
 
