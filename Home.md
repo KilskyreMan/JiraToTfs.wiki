@@ -156,4 +156,4 @@ When logging, please include
 
 I'm a principal software engineer working for a company called [Sage](http://www.sage.ie/). I have over 15 years+ desktop application development experience.
 
-I can be reached via [LinkedIn](ie.linkedin.com/in/imontgomery).
+I can be reached via [LinkedIn](https://www.linkedin.com/in/imontgomery).
