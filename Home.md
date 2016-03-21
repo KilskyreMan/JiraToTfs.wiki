@@ -136,6 +136,7 @@ The following warnings may appear in the final report post import.
  * Source can be found [here](https://github.com/KilskyreMan/JiraToTfs).
 * Talks to Jira via a customised version of [techTalk.JiraRestClient](https://github.com/techtalk/JiraRestClient).
 * Talks to TFS via Microsoft.TeamFoundation.Client v2.0.50727.
+* Tested against TFS Server 2012 and 2013 (*should* work against 2010).
 
 ## Acknowledgements
 This utility would not be possible with out the help / consumption of
