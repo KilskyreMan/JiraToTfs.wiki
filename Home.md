@@ -145,5 +145,15 @@ This utility would not be possible with out the help / consumption of
 * [Log4Net](https://logging.apache.org/log4net/)
 * [FreeExtractor](http://freeextractor.sourceforge.net/FreeExtractor/)
 
-## Contact Details / Raising issues
-Todo..
+## Raising Issues
+Please raise any issues you find [here](https://github.com/KilskyreMan/JiraToTfs/issues).
+When logging, please include
+* Clear description of problem at hand.
+* Clear steps to reproduce problem.
+* Attach exceptions log (which can be found under application folder, called JiraToTfs.txt).
+
+## About me
+
+I'm a principal software engineer working for a company called [Sage](http://www.sage.ie/). I have over 15 years+ desktop application development experience.
+
+I can be reached via [LinkedIn](ie.linkedin.com/in/imontgomery).
