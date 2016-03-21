@@ -154,6 +154,6 @@ When logging, please include
 
 ## About me
 
-I'm a principal software engineer working for a company called [Sage](http://www.sage.ie/). I have over 15 years+ desktop application development experience.
+I'm a principal software engineer working for a company called [Sage](http://www.sage.ie/). I have over 15 years+ desktop application development experience and have an interest in contributing to the Open Source community.
 
 I can be reached via [LinkedIn](https://www.linkedin.com/in/imontgomery).
