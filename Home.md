@@ -66,7 +66,7 @@ If Impersonation is *not* turned on, JiraToTFS will warn you.
 
 ***Note*** It's possible to import tickets with Impersonation turned *off*. If this is the case all tickets will be created under the credentials of the person running this utility.
 
-###Advanced Settings
+###Step 3 (If required) - Advanced Settings
 For the most part, supplying your Jira and TFS credentials / TFS Project is enough to get importing.
 
 If you want to change the mappings between Jira and TFS ticket 'types' or provide default values for customised fields you will need to access "Advanced Settings".
@@ -99,6 +99,19 @@ Some organisations define their own unique prioritisation listing for bugs.
 Instead of using Microsoft's standard Priority Field, you can choose a custom field to hold prioritisation.
 
 To restore defaults click ***Restore Defaults***.
+
+###Step 4 - Click 'Import Now'
+Go baby go...
+
+###Post-Import
+Following a successful import, clicking on ***View Report*** will give you a detailed breakdown of tickets imported and any warnings raised.
+
+If import is ***not*** successful there is an additional 'exceptions' log generated in the application folder (normally 
+C:\Program Files (x86)\JiraToTfs) called ***JiraToTfs.txt***.
+
+Please include this log when raising a bug / query against this utility.
+
+####Undoing Imported Tickets
 
 ## Common errors
 
