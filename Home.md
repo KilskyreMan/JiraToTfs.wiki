@@ -103,13 +103,19 @@ To restore defaults click ***Restore Defaults***.
 ## Common errors
 
 ###JIRA returned status: Unauthorized
-Unable to connect to Jira. Check your Jira credentials (user name and / or password) and try again.
+Unable to connect to Jira. Check your Jira credentials (user name and / password / Project Key) and try again.
 
 ###Jira returned status: Forbidden
-Either you don't have rights to import via the REST api or REST API has not been enabled for this project. Contact your Jira Administrator for help.
+Either you don't have rights to import via the REST API or REST API has not been enabled for this project. Contact your Jira Administrator for help.
 
 ###TF400324: Team Foundation Services not available from server
 Communication has been lost with TFS server. Check internet / network settings and reselect via the "select" button.
+
+##Common Warnings
+
+The following warnings may appear in the final report post import.
+
+###
 
 ## Technical Details
 * JiraToTfs is written in C# using Visual Studio 2012
