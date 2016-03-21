@@ -8,7 +8,7 @@ It is published under the [GNU Public License](http://www.gnu.org/licenses/gpl-3
 
 ## What can it do?
 + Supports Agile, CMMI, Scrum and customised [templates](https://msdn.microsoft.com/en-us/library/vs/alm/work/guidance/choose-process).
-+ Supports [impersonation](http://blogs.microsoft.co.il/shair/2010/08/23/tfs-api-part-29-tfs-impersonation/)
++ Supports [impersonation ('Make request on behalf of Others')](http://blogs.microsoft.co.il/shair/2010/08/23/tfs-api-part-29-tfs-impersonation/)
 + Will maintain as much Jira information as possible:
  + Stories, Bugs etc. mapped accordingly to their TFS equivalent.
  + Jira links between tickets / sub tickets maintained.
