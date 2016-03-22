@@ -124,6 +124,9 @@ Either you don't have rights to import via the REST API or REST API has not been
 ###TF400324: Team Foundation Services not available from server
 Communication has been lost with TFS server. Check internet / network settings and reselect via the "select" button.
 
+###Cannot load issue
+You may receive this error if communication is lost with your Jira server. Check internet / network settings and try again.
+
 ##Common Warnings
 
 The following warnings may appear in the final report post import.
