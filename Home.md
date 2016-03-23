@@ -136,6 +136,9 @@ You may receive this error if communication is lost with your Jira server. Check
 
 The following warnings may appear in the final report post import.
 
+###Failed to impersonate 'Jane Doe'. (This person does not have rights to create work items in TFS.)
+Todo..
+
 ###
 
 ## Technical Details
