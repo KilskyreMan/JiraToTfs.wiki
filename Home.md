@@ -34,7 +34,7 @@ JiraToTFS requires
 ###Before you Begin
 * Ensure you have set up your [TFS Project](https://msdn.microsoft.com/en-us/library/vs/alm/overview/create-team-project).
  * You can use a pre-existing project. Existing (TFS) tickets will be left untouched.
-* Ensure matching (Jira) users are correctly [assigned](https://msdn.microsoft.com/en-us/library/bb558971.aspx) to your TFS project.
+* Ensure matching Jira users are correctly [assigned](https://msdn.microsoft.com/en-us/library/bb558971.aspx) to your TFS project.
 
 ###Step 1 - Supply your Jira Credentials and Project Key
 [[images/JiraToTfs-Step1.png]]
