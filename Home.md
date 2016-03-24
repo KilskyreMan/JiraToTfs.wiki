@@ -120,31 +120,29 @@ Please include this log when raising a bug / query against this utility.
 
 ## Common errors
 
-###JIRA returned status: Unauthorized
+####JIRA returned status: Unauthorized
 Unable to connect to Jira. Check your Jira credentials (user name and / password / Project Key) and try again.
 
-###Jira returned status: Forbidden
+####Jira returned status: Forbidden
 Either you don't have rights to import via the REST API or REST API has not been enabled for this project. Contact your Jira Administrator for help.
 
-###TF400324: Team Foundation Services not available from server
+####TF400324: Team Foundation Services not available from server
 Communication has been lost with TFS server. Check internet / network settings and reselect via the "select" button.
 
-###Cannot load issue
+####Cannot load issue
 You may receive this error if communication is lost with your Jira server. Check internet / network settings and try again.
 
 ##Common Warnings
 
-The following warnings may appear in the final report post import.
-
-###No users assigned to this project
+####No users assigned to this project
 Aside from the administrator, there are no users assigned to selected TFS project. If you are not logged into TFS as the administrator you will not be able to import tickets into this project.
 If logged in as administrator, you can continue, otherwise [assign](https://msdn.microsoft.com/en-us/library/ms253045(v=vs.100).aspx)some users to this project.
 
-###Impersonation not enabled
+####Impersonation not enabled
 You have users assigned to selected TFS project but impersonation is not enabled on the server. Contact your local TFS administrator to correct.
 You can import with impersonation enabled but all tickets will be created under your name (the person logged into TFS).
 
-###Failed to impersonate 'User'. (This person does not have rights to create work items in TFS.)
+####Failed to impersonate 'User'. (This person does not have rights to create work items in TFS.)
 A matching Jira user was found in TFS but does not have rights to create a ticket against selected TFS Project. As such, default ticket creator or person running this utility created the ticket instead.
 
 ## Technical Details
