@@ -76,6 +76,8 @@ For the most part, supplying your Jira and TFS credentials / TFS Project is enou
 
 If you want to change the mappings between Jira and TFS ticket 'types' or provide default values for customised fields you will need to access "Advanced Settings".
 
+**Note** Advanced Settings is only enabled if you have provided your Jira credentials and selected a TFS project.
+
 ####Work Item Type Tab
 Here you can re-arrange ticket type mappings between Jira and TFS. For example: a task in Jira can be mapped to a Product Backlog Item in TFS.
 
