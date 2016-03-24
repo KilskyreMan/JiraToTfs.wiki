@@ -145,6 +145,9 @@ You can import with impersonation turned off but all tickets will be created und
 ####Failed to impersonate 'User'. (This person does not have rights to create work items in TFS.)
 A matching Jira user was found in TFS but does not have rights to create a ticket against selected TFS Project. As such, default ticket creator or person running this utility created the ticket instead.
 
+####Failed to attach item.. Exceeds supported file upload size
+TFS Server attachment size is 4MB by default. Tickets with attachment size bigger than this will still be imported but their associated attachment will not. Attachment size can be [increased](https://msdn.microsoft.com/en-us/library/ms400780.aspx)by your TFS Administrator.
+
 ## Technical Details
 * JiraToTfs is written in C# using Visual Studio 2012
  * Will also build and run under Visual Studio 2015.
