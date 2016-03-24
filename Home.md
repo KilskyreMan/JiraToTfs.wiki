@@ -134,7 +134,7 @@ You may receive this error if communication is lost with your Jira server. Check
 
 ##Common Warnings
 
-####No users assigned to this project
+####No users assigned to selected TFS Project
 Aside from the administrator, there are no users assigned to selected TFS project. If you are not logged into TFS as the administrator you will not be able to import tickets into this project.
 If logged in as administrator, you can continue, otherwise [assign](https://msdn.microsoft.com/en-us/library/ms253045(v=vs.100).aspx) some matching users.
 
