@@ -106,7 +106,8 @@ Instead of using Microsoft's standard Priority Field, you can choose a custom fi
 To restore defaults click ***Restore Defaults***.
 
 ###Step 4 - Click 'Import Now'
-Go baby go...
+Nothing left to do but click 'Import Now' and go for a coffee break.
+This could take some time depending on the volume of tickets to import.
 
 ###Post-Import
 Following a successful import, clicking on ***View Report*** will give you a detailed breakdown of tickets imported and any warnings raised.
@@ -117,6 +118,8 @@ C:\Program Files (x86)\JiraToTfs) called ***JiraToTfs.txt***.
 Please include this log when raising a bug / query against this utility.
 
 ####Undoing Imported Tickets
+Following a successful import, JiraToTfs generates a batch file called **UndoImport.bat** (located in application folder), that, when run will remove tickets just imported.
+UndoImport.bat uses a custom console based application to remove created tickets. Source for this tool can be found alongside sources for JiraToTfs.
 
 ## Common errors
 
