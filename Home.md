@@ -136,10 +136,13 @@ You may receive this error if communication is lost with your Jira server. Check
 
 The following warnings may appear in the final report post import.
 
-###Failed to impersonate 'Jane Doe'. (This person does not have rights to create work items in TFS.)
-Todo..
+###No users assigned to this project
 
-###
+###Impersonation not enabled
+
+
+###Failed to impersonate '<User>'. (This person does not have rights to create work items in TFS.)
+A matching Jira user was found in TFS but does not have rights to create a ticket against selected TFS Project. As such, default ticket creator or person running this utility created the ticket instead.
 
 ## Technical Details
 * JiraToTfs is written in C# using Visual Studio 2012
