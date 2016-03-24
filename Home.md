@@ -140,7 +140,7 @@ If logged in as administrator, you can continue, otherwise [assign](https://msdn
 
 ####Impersonation not enabled
 You have users assigned to selected TFS project but impersonation is not enabled on the server. Contact your local TFS administrator to correct.
-You can import with impersonation enabled but all tickets will be created under your name (the person logged into TFS).
+You can import with impersonation turned off but all tickets will be created under your name (the person logged into TFS).
 
 ####Failed to impersonate 'User'. (This person does not have rights to create work items in TFS.)
 A matching Jira user was found in TFS but does not have rights to create a ticket against selected TFS Project. As such, default ticket creator or person running this utility created the ticket instead.
