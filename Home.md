@@ -20,7 +20,7 @@ It is published under the [GNU Public License](http://www.gnu.org/licenses/gpl-3
 
 ## Current Release
 **Latest Build**
-* v1.0.0 can be found on GitHub [here](https://github.com/KilskyreMan/JiraToTfs/releases).
+* v1.1.0 can be found on GitHub [here](https://github.com/KilskyreMan/JiraToTfs/releases).
 
 **Run-time Requirements**
 
